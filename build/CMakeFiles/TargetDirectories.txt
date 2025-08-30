@@ -1,0 +1,3 @@
+/home/naky/Desktop/utec/2025-2/Progra3/2Semana/sobrecarga/build/CMakeFiles/sobrecarga.dir
+/home/naky/Desktop/utec/2025-2/Progra3/2Semana/sobrecarga/build/CMakeFiles/edit_cache.dir
+/home/naky/Desktop/utec/2025-2/Progra3/2Semana/sobrecarga/build/CMakeFiles/rebuild_cache.dir
